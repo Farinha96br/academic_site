@@ -21,7 +21,7 @@
 
 ## 📊 GitHub Stats
 
-![Farinha96br's GitHub stats](https://github-readme-stats.vercel.app/api?username=Farinha96br&show_icons=true&theme=default)
+![GitHub contribution statistics showing repository count, stars, commits, and pull requests](https://github-readme-stats.vercel.app/api?username=Farinha96br&show_icons=true&theme=default)
 
 ---
 
