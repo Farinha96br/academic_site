@@ -163,9 +163,6 @@ h1 {
 .fig::before {
 	content: '';
 	position: absolute; inset: 0;
-	background-image:
-		repeating-linear-gradient(45deg, transparent, transparent 8px, rgba(0,0,0,0.03) 8px, rgba(0,0,0,0.03) 9px),
-		repeating-linear-gradient(-45deg, transparent, transparent 8px, rgba(0,0,0,0.03) 8px, rgba(0,0,0,0.03) 9px);
 }
 
 .fig svg { opacity: 0.25; position: relative; z-index: 1; }
