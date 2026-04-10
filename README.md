@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi there, I'm Farinha96br! 👋
 
-<!--
-**Farinha96br/farinha96br** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
 
-Here are some ideas to get you started:
+- 🔭 I'm currently working on exciting projects
+- 🌱 I'm currently learning new technologies
+- 👯 I'm looking to collaborate on open-source projects
+- 💬 Ask me about anything — I'm happy to help!
+- 📫 How to reach me: check out my repositories and open an issue
+- ⚡ Fun fact: I love coding and building things
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛠️ Technologies & Tools
+
+![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat&logo=github)
+![Git](https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white)
+![VS Code](https://img.shields.io/badge/-VS%20Code-007ACC?style=flat&logo=visual-studio-code)
+
+---
+
+## 📊 GitHub Stats
+
+![Farinha96br's GitHub stats](https://github-readme-stats.vercel.app/api?username=Farinha96br&show_icons=true&theme=default)
+
+---
+
+## 📌 Pinned Projects
+
+Check out my pinned repositories below for my best work! ⬇️
